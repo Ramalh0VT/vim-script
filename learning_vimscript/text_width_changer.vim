@@ -1,5 +1,5 @@
 echo &textwidth
-let &textwidth = 30
+let &textwidth = 40
 
 echo ""
 echon &textwidth
