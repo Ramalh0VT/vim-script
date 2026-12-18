@@ -1,10 +1,9 @@
 :let valueToCompoundEffectBeTested = 1
-
+:let valueToCompoundEffectBeTestedReplicator 
 :let i = 0
 
-while i <= 365
-:	let valueToCompoundEffectBeTested += valueToCompoundEffectBeTested / 100
-:	let i += 1
-:endwhile
+:for i in range(365)
+:	let valueToCompoundEffectBeTested += 
+:endfor
 
-:echo value
+:echo valueToCompoundEffectBeTested
